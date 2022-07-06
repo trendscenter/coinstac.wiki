@@ -12,6 +12,8 @@ This section contains our current team members and their preferred roles and res
 
 - [Dylan Martin](https://github.com/dylanmartin/), _Software Engineer_: Dylan enjoys application development, architecture planning and integrating cloud services.
 
+- [Ross Kelly](https://github.com/rssk/), _Lead Software Engineer_: Ross does Coinstac's technical design and planning, and enjoys architecting systems and data sharing.  
+
 # Project Management Resources
 We are using Github's [Project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects) and [Issue](https://docs.github.com/en/issues) features to manage our software development lifecycle. You can find concrete ways to contribute, or simply follow our work, on our project management dashboards:
 - The [Application Development Dashboard](https://github.com/orgs/trendscenter/projects/2/views/1) tracks our day-to-day software application development work.
