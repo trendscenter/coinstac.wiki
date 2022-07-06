@@ -10,6 +10,8 @@ Let's do research!
 This section contains our current team members and their preferred roles and responsibilities on this project. This information can be used to find the right kind of help and to know who to assign [Github Issues](https://github.com/trendscenter/coinstac/issues) to.
 - [Paul Prae](https://github.com/praeducer/), _Technical Project Lead and Data Platform Architect_: As a tech lead, Paul enjoys being a success coach. He helps people have fun while building quality software products. As an architect, Paul enjoys working in cloud and data operations. On COINSTAC, his current focus areas are implementing agile software development processes and bringing new innovations to COINSTAC's cloud architecture.
 
+- [Dylan Martin](https://github.com/dylanmartin/), _Software Engineer_: Dylan enjoys application development, architecture planning and integrating cloud services.
+
 # Project Management Resources
 We are using Github's [Project](https://docs.github.com/en/issues/trying-out-the-new-projects-experience/about-projects) and [Issue](https://docs.github.com/en/issues) features to manage our software development lifecycle. You can find concrete ways to contribute, or simply follow our work, on our project management dashboards:
 - The [Application Development Dashboard](https://github.com/orgs/trendscenter/projects/2/views/1) tracks our day-to-day software application development work.
