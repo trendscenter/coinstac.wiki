@@ -12,7 +12,7 @@ You can learn more about Github's new project management features in [this video
 
 How does the COINSTAC team define a Milestone?
 
-    A Milestone is equivalent to a Theme for Agile methodologies. A Milestone, or Theme, is the widest area of focus that can help an Agile team track organizational goals, it can also be used to group wider organizational goals to other similar activities. A Milestone is the largest unit of work in our agile planning — all related user stories and Issues fall underneath this.
+A Milestone is equivalent to a Theme for Agile methodologies. A Milestone, or Theme, is the widest area of focus that can help an Agile team track organizational goals, it can also be used to group wider organizational goals to other similar activities. A Milestone is the largest unit of work in our agile planning: all related user stories and Issues fall underneath this.
 
 Milestones can be used as a big container that covers similar Github Issues. We simply add a label to group Milestones accordingly on our Github Project Boards. No matter what you do, the purpose of a Milestone is to define the common characteristics between specific areas and group them under one heading.
 
