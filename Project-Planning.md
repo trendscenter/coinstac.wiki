@@ -17,9 +17,9 @@ A Milestone is equivalent to a Theme for Agile methodologies. A Milestone, or Th
 Milestones can be used as a big container that covers similar Github Issues. We simply add a label to group Milestones accordingly on our Github Project Boards. No matter what you do, the purpose of a Milestone is to define the common characteristics between specific areas and group them under one heading.
 
 We organize our Product Roadmap into Github [Milestones](https://docs.github.com/en/issues/using-labels-and-milestones-to-track-work/about-milestones). Here are our current focus areas:
-- [User Experience](https://github.com/trendscenter/coinstac/milestone/11)
-- [DevOps](https://github.com/trendscenter/coinstac/milestone/13)
-- [Documentation](https://github.com/trendscenter/coinstac/milestone/15)
+- [User Experience Milestone Planning](https://github.com/trendscenter/coinstac/milestone/11)
+- [DevOps Milestone Planning](https://github.com/trendscenter/coinstac/wiki/DevOps-Milestone-Planning)
+- [Documentation Milestone Planning](https://github.com/trendscenter/coinstac/milestone/15)
 
 A goal of ours is to scope each Milestone as a six-week effort. 
 
