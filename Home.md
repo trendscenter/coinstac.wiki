@@ -18,3 +18,4 @@ This section contains our current team members and their preferred roles and res
 
 # Key Wiki Resources
 ## [Project Planning](https://github.com/trendscenter/coinstac/wiki/Project-Planning)
+## [Developer Onboarding](https://github.com/trendscenter/coinstac/wiki/Developer-Onboarding)
