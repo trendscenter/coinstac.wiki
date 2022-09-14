@@ -2,7 +2,7 @@
 
 > Decentralized Analyses Made Easy
 
-The Collaborative Informatics and Neuroimaging Suite Toolkit for Anonymous Computation (COINSTAC) is a tool developed to overcome barriers to collaboration through the use of federated analysis and standardization of collaboration methods. COINSTAC enables users to create collaborative consortia which allow for decentralized computations to be run against the data of all consortia members in place. The data is never moved or shared, and only group-level derivatives are passed back. The loads on computational and storage resources are distributed among sites. Datasets themselves do not need to be transferred. Since COINSTAC allow computations to use the principles of differential privacy, no sensitive data needs to be shared, and thus, many of the policy restrictions that come with sharing data can no longer apply.
+The Collaborative Informatics and Neuroimaging Suite Toolkit for Anonymous Computation (COINSTAC) is a tool developed to overcome barriers to collaboration through the use of federated analysis and standardization of collaboration methods. COINSTAC enables users to create collaborative consortia which and run decentralized computations against the data of consortia members in-place. The data is never moved or shared, and only group-level derivatives are passed back. This allows for large scale collaborative analysis between multiple sites without the technological, policy, and administrative concerns that come with centralized analysis. 
 
 Let's do research!
 
