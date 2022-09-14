@@ -16,3 +16,6 @@ https://uxmag.com/articles/ux-personas-are-useless-unless-created-properly
 * needs a environment to develop and test computations in a 
   repeatable manner abstracted from researchers systems
 * needs to distribute and generate a usable end-user interface for said computation
+
+
+https://github.com/trendscenter/coinstac/wiki/test
